@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>As Above So Below — Catacombs</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="overlay">
+<h1>WASD TO MOVE - PRESS R TO LIGHT THE TORCH - PRESS SPACE TO JUMP</h1>
+</div>
+<canvas id="c"></canvas>
+
+<!-- Import map to allow bare specifiers (e.g. "three") in module imports -->
+<script type="importmap">
+{
+	"imports": {
+		"three": "https://unpkg.com/three@0.152.2/build/three.module.js",
+		"three/": "https://unpkg.com/three@0.152.2/"
+	}
+}
+</script>
+
+<script type="module" src="renderer.js"></script>
+</body>
+</html>
